@@ -1,0 +1,14 @@
+{
+	"@metadata": {
+		"authors": [
+			"Tauqeerkhansurani"
+		]
+	},
+	"sofa-desc": "MediaWiki کیتے رپورٹنگ ایکسٹینشن",
+	"sofa-noschemakey": "<code>schema</code> تے <code>key</code> ݙوہاں دی وضاحت ضروری ہے۔",
+	"sofa-invalidschema": "اسکیما ناں غلط ہے۔",
+	"sofa-invalidkey": "کلید ناں غلط ہے۔",
+	"sofa-invalidvalue": "قدر کیتے ورتی ڳئی قدر غلط ہے۔",
+	"right-sofa-edit": "Sofa اسکیما صفحے ترمیم کرو",
+	"action-sofa-edit": "Sofa schema صفحہ سودھو"
+}
